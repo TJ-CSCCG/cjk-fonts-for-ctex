@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.2](https://github.com/TJ-CSCCG/cjk-fonts-for-ctex/compare/v1.0.1...v1.0.2) (2026-12-01)
+
+
+### 文档与维护 | Docs & Maintenance
+
+* every release bumps only the patch version ([#6](https://github.com/TJ-CSCCG/cjk-fonts-for-ctex/issues/6)) ([a8bd846](https://github.com/TJ-CSCCG/cjk-fonts-for-ctex/commit/a8bd846d6646e9219fb8a4a27f051a0eea7fd376))
+* keep the release-please config and manifest in .github ([#8](https://github.com/TJ-CSCCG/cjk-fonts-for-ctex/issues/8)) ([79ce3be](https://github.com/TJ-CSCCG/cjk-fonts-for-ctex/commit/79ce3be5912499ebf622d1ad6fe338ee62bb7289))
+
 ## [1.0.1](https://github.com/TJ-CSCCG/cjk-fonts-for-ctex/compare/v1.0.0...v1.0.1) (2026-11-27)
 
 
